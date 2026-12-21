@@ -55,7 +55,7 @@ jobs:
   # tag ("workflow was not found", 2026-11-25). A fork follows a new release by syncing with this repository.
   attempt:
     needs: start
-    uses: encorescience/encore-protocol/.github/workflows/sequence.yml@c8423f94dd03923a5eb9e27a037a9cea9cee2c3a   # v0.1.8
+    uses: encorescience/encore-protocol/.github/workflows/sequence.yml@c714d20c53e83185c820c402cd377b25e8b7aaed   # v0.1.13
     with:
       paper: ${{ inputs.paper }}
       from: ${{ inputs.from }}
